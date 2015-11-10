@@ -1,1 +1,1 @@
-Welcome to the javascript wiki!
+1.[Variables](https://github.com/galladoroman/javascript/wiki/Variables)
